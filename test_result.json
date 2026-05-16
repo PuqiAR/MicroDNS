@@ -1,0 +1,38 @@
+{
+  "microdns": {
+    "avg_latency_ms": 2.1571330472102996,
+    "median_latency_ms": 1.019,
+    "p95_latency_ms": 5.263,
+    "p99_latency_ms": 28.872,
+    "max_latency_ms": 65.046,
+    "min_latency_ms": 0.502,
+    "success_rate": 94.71544715447155,
+    "total_queries": 246,
+    "success_count": 233,
+    "fail_count": 13,
+    "timed_out": 13,
+    "nxdomain_count": 7
+  },
+  "system_dns": {
+    "avg_latency_ms": 105.64756790123455,
+    "median_latency_ms": 49.994,
+    "p95_latency_ms": 422.628,
+    "p99_latency_ms": 1053.236,
+    "max_latency_ms": 1569.592,
+    "min_latency_ms": 20.819,
+    "success_rate": 98.78048780487805,
+    "total_queries": 246,
+    "success_count": 243,
+    "fail_count": 3,
+    "timed_out": 0,
+    "nxdomain_count": 18
+  },
+  "comparison": {
+    "latency_improvement_pct": 97.95818011709753,
+    "success_rate_diff_pct": -4.065040650406502,
+    "overall_winner": "MicroDNS",
+    "domestic_winner": "系统DNS",
+    "global_winner": "MicroDNS"
+  },
+  "timestamp": "2026-05-16 16:05:27"
+}

@@ -1,0 +1,97 @@
+# MicroDNS 配置示例
+# 将此文件复制为 config.yaml 并根据需要修改
+
+general:
+  bind_address: "0.0.0.0"     # 监听地址
+  data_dir: "./data"           # 数据目录（存储数据库等）
+  domain_timeout: 3000         # 域名查询超时（毫秒）
+  china_list_path: "./data/china_domains.txt"  # 国内域名列表（dnsmasq-china-list 格式）
+  gfwlist_path: ""             # gfwlist 文件路径（可选）
+
+dns:
+  enabled: true                # 启用 DNS 服务器
+  port: 53                     # DNS 端口（需要管理员/root权限）
+
+doh:
+  enabled: true                # 启用 DNS-over-HTTPS
+  # DoH 使用 Web 面板端口
+
+dot:
+  enabled: false               # 启用 DNS-over-TLS
+  port: 853                    # DoT 端口
+  cert: ""                     # TLS 证书路径
+  key: ""                      # TLS 私钥路径
+
+web:
+  enabled: true                # 启用 Web 管理面板
+  port: 5380                   # Web 面板端口
+
+upstream:
+  # 国内 DNS
+  - name: "aliyun"
+    address: "223.5.5.5"
+    port: 53
+    protocol: "udp"
+    region: "cn"
+    weight: 10
+    enabled: true
+    timeout: 3000
+
+  - name: "dnspod"
+    address: "119.29.29.29"
+    port: 53
+    protocol: "udp"
+    region: "cn"
+    weight: 10
+    enabled: true
+    timeout: 3000
+
+  # 国际 DNS (UDP)
+  - name: "google"
+    address: "8.8.8.8"
+    port: 53
+    protocol: "udp"
+    region: "global"
+    weight: 5
+    enabled: true
+    timeout: 3000
+
+  - name: "cloudflare"
+    address: "1.1.1.1"
+    port: 53
+    protocol: "udp"
+    region: "global"
+    weight: 5
+    enabled: true
+    timeout: 3000
+
+  # 国际 DNS (DoH - 避免污染)
+  - name: "cloudflare-doh"
+    address: "https://cloudflare-dns.com/dns-query"
+    port: 443
+    protocol: "doh"
+    region: "global"
+    weight: 8
+    enabled: true
+    timeout: 5000
+
+  - name: "google-doh"
+    address: "https://dns.google/dns-query"
+    port: 443
+    protocol: "doh"
+    region: "global"
+    weight: 8
+    enabled: true
+    timeout: 5000
+
+cache:
+  memory_size: 10000           # 内存缓存最大条目数
+  persistent: true             # 是否持久化缓存到磁盘
+
+log:
+  level: "info"                # 日志级别: debug/info/warn/error
+  file: "./data/microdns.log"  # 日志文件路径
+  max_size: 10                 # 日志文件最大大小（MB）
+  max_backups: 7               # 保留的日志备份数
+  max_age: 30                  # 日志保留天数
+  console: true                # 是否输出到控制台

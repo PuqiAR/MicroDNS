@@ -1,0 +1,5805 @@
+[
+  {
+    "domain": "qq.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "112.60.14.252"
+      ],
+      "latency_ms": 4293800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "113.108.81.189",
+        "123.150.76.218",
+        "203.205.254.157"
+      ],
+      "latency_ms": 38556400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "cnblogs.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "101.37.97.51"
+      ],
+      "latency_ms": 5332200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "101.37.97.51"
+      ],
+      "latency_ms": 41490800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "csdn.net",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "124.70.25.132"
+      ],
+      "latency_ms": 3676800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "124.70.25.132"
+      ],
+      "latency_ms": 43993900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "huawei.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "121.37.49.12"
+      ],
+      "latency_ms": 2638200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "121.37.49.12"
+      ],
+      "latency_ms": 45536500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "163.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "59.111.160.244"
+      ],
+      "latency_ms": 3151900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "59.111.160.244"
+      ],
+      "latency_ms": 50007200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "51job.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "114.80.176.40"
+      ],
+      "latency_ms": 4282600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "114.80.176.40"
+      ],
+      "latency_ms": 48568500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "10086.cn",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "183.207.44.251"
+      ],
+      "latency_ms": 503700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "36.160.2.81",
+        "183.207.44.251"
+      ],
+      "latency_ms": 45611700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "tmall.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "59.82.44.45"
+      ],
+      "latency_ms": 2638200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "59.82.43.82",
+        "59.82.120.115",
+        "59.82.44.54",
+        "59.82.133.159",
+        "59.82.133.135",
+        "59.82.133.133",
+        "59.82.44.45",
+        "59.82.44.30"
+      ],
+      "latency_ms": 89897100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "126.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "117.135.214.6"
+      ],
+      "latency_ms": 1017700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "117.135.214.6"
+      ],
+      "latency_ms": 46051200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "wps.cn",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "121.36.32.232"
+      ],
+      "latency_ms": 502800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "121.36.32.232"
+      ],
+      "latency_ms": 48002900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "qiniu.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "117.148.167.206"
+      ],
+      "latency_ms": 806200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "117.148.167.206"
+      ],
+      "latency_ms": 52958700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "lenovo.com.cn",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.89.102.163"
+      ],
+      "latency_ms": 1449100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "23.49.123.153"
+      ],
+      "latency_ms": 71108700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "alipay.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "110.76.8.255"
+      ],
+      "latency_ms": 519500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "110.76.8.255",
+        "110.75.130.45"
+      ],
+      "latency_ms": 38955100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "ucloud.cn",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "106.75.154.140"
+      ],
+      "latency_ms": 2963600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "106.75.79.228",
+        "113.31.113.101",
+        "106.75.154.140"
+      ],
+      "latency_ms": 91575700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "2345.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "139.196.82.176"
+      ],
+      "latency_ms": 504000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "103.255.201.148",
+        "139.196.82.176"
+      ],
+      "latency_ms": 45789400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "ccb.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "111.46.48.89"
+      ],
+      "latency_ms": 682200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "124.126.72.25"
+      ],
+      "latency_ms": 75831200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "douyin.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "122.14.236.45"
+      ],
+      "latency_ms": 502800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "122.14.229.64",
+        "122.14.229.58",
+        "122.14.229.63",
+        "122.14.236.45",
+        "101.126.56.165",
+        "101.126.56.164"
+      ],
+      "latency_ms": 73276900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "xiaomi.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "111.13.141.215"
+      ],
+      "latency_ms": 2283800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "111.13.141.215"
+      ],
+      "latency_ms": 43398900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "oneplus.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "106.3.16.58"
+      ],
+      "latency_ms": 1019200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "106.3.16.58"
+      ],
+      "latency_ms": 61460100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "huanqiu.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "183.253.56.58"
+      ],
+      "latency_ms": 502600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "36.158.213.13",
+        "183.253.56.58"
+      ],
+      "latency_ms": 43860900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "bilibili.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "119.3.70.188"
+      ],
+      "latency_ms": 1021100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "8.134.50.24",
+        "47.103.24.173",
+        "139.159.241.37",
+        "119.3.70.188"
+      ],
+      "latency_ms": 47445900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "gome.com.cn",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "180.184.80.64"
+      ],
+      "latency_ms": 4293800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "180.184.80.64"
+      ],
+      "latency_ms": 221352800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "work.weixin.qq.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "114.117.119.114"
+      ],
+      "latency_ms": 1026500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "106.55.209.39",
+        "114.117.119.114"
+      ],
+      "latency_ms": 70626000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "hikvision.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "115.223.8.95"
+      ],
+      "latency_ms": 1055400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "115.223.8.95"
+      ],
+      "latency_ms": 46131200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "yeah.net",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "117.135.214.7"
+      ],
+      "latency_ms": 1189300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "117.135.214.7"
+      ],
+      "latency_ms": 47336800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "vivo.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "39.97.197.110"
+      ],
+      "latency_ms": 1586700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "39.97.197.110"
+      ],
+      "latency_ms": 51708200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "bankofchina.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": null,
+      "latency_ms": 65046600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": null,
+      "latency_ms": 48363800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "no"
+  },
+  {
+    "domain": "abchina.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": null,
+      "latency_ms": 29503800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": null,
+      "latency_ms": 50083600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "taobao.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "59.82.44.240"
+      ],
+      "latency_ms": 1237000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "59.82.122.165",
+        "59.82.122.140",
+        "59.82.43.239",
+        "59.82.44.240",
+        "59.82.122.130",
+        "59.82.43.234",
+        "59.82.121.163",
+        "59.82.43.238"
+      ],
+      "latency_ms": 39921300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "zhihu.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "182.61.194.9"
+      ],
+      "latency_ms": 1576600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "182.61.194.9"
+      ],
+      "latency_ms": 51347200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "ctrip.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "8.153.91.124"
+      ],
+      "latency_ms": 1187800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "8.153.91.124",
+        "8.153.170.107"
+      ],
+      "latency_ms": 54791600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "haosou.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "111.7.73.42"
+      ],
+      "latency_ms": 529500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "61.172.185.170",
+        "171.8.167.22"
+      ],
+      "latency_ms": 207051100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "chinanews.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "112.48.230.6"
+      ],
+      "latency_ms": 604300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "120.232.104.162"
+      ],
+      "latency_ms": 253342500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "qpic.cn",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "58.60.9.47"
+      ],
+      "latency_ms": 1608300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "58.60.9.47"
+      ],
+      "latency_ms": 66763300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "aliyun.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "106.11.253.83"
+      ],
+      "latency_ms": 1028900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "106.11.253.83",
+        "106.11.249.99",
+        "106.11.248.146",
+        "140.205.60.46",
+        "106.11.172.9",
+        "140.205.135.3"
+      ],
+      "latency_ms": 77012400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "huya.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "8.134.72.12"
+      ],
+      "latency_ms": 1120200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "36.163.20.72",
+        "139.224.246.153",
+        "117.185.17.159",
+        "118.196.29.141"
+      ],
+      "latency_ms": 47832000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "mail.163.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "117.135.214.20"
+      ],
+      "latency_ms": 3151900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "117.135.214.20",
+        "117.135.214.3"
+      ],
+      "latency_ms": 404256200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "mail.qq.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "120.233.21.78"
+      ],
+      "latency_ms": 502900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "120.233.21.78",
+        "120.232.23.237",
+        "120.233.18.250"
+      ],
+      "latency_ms": 48937600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "china.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": null,
+      "latency_ms": 28872500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": null,
+      "latency_ms": 42282400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "chinaunicom.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "120.52.99.224"
+      ],
+      "latency_ms": 3676800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "120.52.99.224"
+      ],
+      "latency_ms": 423538300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "qingcloud.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "61.174.253.102"
+      ],
+      "latency_ms": 595500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "61.174.253.102"
+      ],
+      "latency_ms": 85075600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "zhaopin.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "120.233.185.57"
+      ],
+      "latency_ms": 614100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "36.158.212.248",
+        "120.233.185.57"
+      ],
+      "latency_ms": 120802100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "sina.com.cn",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "49.7.37.60"
+      ],
+      "latency_ms": 1301700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "111.13.134.203",
+        "49.7.37.60"
+      ],
+      "latency_ms": 231265700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "gtimg.cn",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "0.0.0.1"
+      ],
+      "latency_ms": 503400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "0.0.0.1"
+      ],
+      "latency_ms": 57389300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "zte.com.cn",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "218.2.178.36"
+      ],
+      "latency_ms": 637000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "112.86.247.172",
+        "218.2.178.36"
+      ],
+      "latency_ms": 50885500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "kingsoft.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "120.92.70.205"
+      ],
+      "latency_ms": 1038200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "120.92.70.205"
+      ],
+      "latency_ms": 44230000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "feishu.cn",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "101.126.58.133"
+      ],
+      "latency_ms": 503300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "101.126.58.133",
+        "122.14.236.76"
+      ],
+      "latency_ms": 54195300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "icbc.com.cn",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "117.144.141.19"
+      ],
+      "latency_ms": 1062900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "117.184.157.159"
+      ],
+      "latency_ms": 41639600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "suning.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "112.25.234.196"
+      ],
+      "latency_ms": 503100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "218.2.112.234"
+      ],
+      "latency_ms": 43252300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "deepin.org",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "198.41.206.154"
+      ],
+      "latency_ms": 503100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "198.41.206.154"
+      ],
+      "latency_ms": 75878800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "baidu.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "111.63.65.247"
+      ],
+      "latency_ms": 521600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "124.237.177.164",
+        "110.242.74.102",
+        "111.63.65.247",
+        "111.63.65.103"
+      ],
+      "latency_ms": 40935500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "oppo.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "117.133.184.158"
+      ],
+      "latency_ms": 502400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "117.133.184.158"
+      ],
+      "latency_ms": 52269600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "mi.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "111.13.141.215"
+      ],
+      "latency_ms": 555800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "111.13.141.215"
+      ],
+      "latency_ms": 50836700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "uc.cn",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "120.241.3.130"
+      ],
+      "latency_ms": 503000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "120.241.3.130"
+      ],
+      "latency_ms": 49161700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "58.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "43.144.202.142"
+      ],
+      "latency_ms": 502500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "42.187.161.231",
+        "43.144.202.142"
+      ],
+      "latency_ms": 45534200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "cctv.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "39.107.241.57"
+      ],
+      "latency_ms": 664700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "39.107.241.57"
+      ],
+      "latency_ms": 43202700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "dji.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "13.35.190.98"
+      ],
+      "latency_ms": 505100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "13.35.190.46",
+        "13.35.190.79",
+        "13.35.190.98",
+        "13.35.190.63"
+      ],
+      "latency_ms": 78032700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "ganji.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "42.187.161.231"
+      ],
+      "latency_ms": 769100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "42.187.161.231",
+        "43.144.202.142"
+      ],
+      "latency_ms": 61495300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "weixin.qq.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "117.185.24.162"
+      ],
+      "latency_ms": 759800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "117.185.24.162",
+        "223.109.215.124"
+      ],
+      "latency_ms": 46919700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "lark.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "198.202.211.1"
+      ],
+      "latency_ms": 743800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "198.202.211.1"
+      ],
+      "latency_ms": 202140500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "wps.cn",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "121.36.32.232"
+      ],
+      "latency_ms": 588300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "121.36.32.232"
+      ],
+      "latency_ms": 52542000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "dangdang.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "39.101.91.100"
+      ],
+      "latency_ms": 1046000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "39.101.91.100",
+        "39.101.89.100"
+      ],
+      "latency_ms": 432236700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "360.cn",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "221.181.72.140"
+      ],
+      "latency_ms": 549400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "221.181.72.140"
+      ],
+      "latency_ms": 368965400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "sogou.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "183.194.238.89"
+      ],
+      "latency_ms": 634700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "43.153.236.147",
+        "43.153.249.87"
+      ],
+      "latency_ms": 52705300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "dnspod.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "183.253.56.58"
+      ],
+      "latency_ms": 1141200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "183.253.56.58"
+      ],
+      "latency_ms": 52070800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "mgtv.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "120.132.47.197"
+      ],
+      "latency_ms": 1814200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "120.132.47.197"
+      ],
+      "latency_ms": 53254500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "dingtalk.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "106.11.40.32"
+      ],
+      "latency_ms": 532600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "106.11.40.32",
+        "106.11.35.100",
+        "106.11.43.136",
+        "106.11.43.160"
+      ],
+      "latency_ms": 352680100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "douyu.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "112.49.23.21"
+      ],
+      "latency_ms": 1073500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "112.49.23.25",
+        "112.49.23.28",
+        "112.51.127.177",
+        "112.49.23.21",
+        "112.51.127.178",
+        "112.49.23.23",
+        "112.51.127.179",
+        "112.49.23.24",
+        "112.51.127.175",
+        "120.241.41.174",
+        "112.49.23.27",
+        "112.51.127.139",
+        "112.51.127.176",
+        "112.51.127.174",
+        "112.51.127.138",
+        "120.241.41.177"
+      ],
+      "latency_ms": 419171200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "cmbchina.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "116.7.243.51"
+      ],
+      "latency_ms": 1630400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "116.7.243.51"
+      ],
+      "latency_ms": 50667200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "tencent.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "43.137.211.57"
+      ],
+      "latency_ms": 704800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "43.137.211.13"
+      ],
+      "latency_ms": 43728100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "dianping.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "202.90.108.5"
+      ],
+      "latency_ms": 1105500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "202.90.108.5"
+      ],
+      "latency_ms": 41907700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "xiaohongshu.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "115.159.15.127"
+      ],
+      "latency_ms": 1202500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "115.159.15.127"
+      ],
+      "latency_ms": 50446700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "youku.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "106.11.43.107"
+      ],
+      "latency_ms": 1125500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "106.11.40.57"
+      ],
+      "latency_ms": 82552000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "xinhuanet.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "39.175.1.143"
+      ],
+      "latency_ms": 673800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "39.175.1.142",
+        "39.175.1.143",
+        "183.201.202.189",
+        "183.201.202.191",
+        "39.175.1.141",
+        "183.201.202.188",
+        "183.201.202.190"
+      ],
+      "latency_ms": 422628200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "kuaishou.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "103.102.202.144"
+      ],
+      "latency_ms": 1296300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "103.102.202.125",
+        "103.107.217.26",
+        "103.102.202.144",
+        "103.102.202.106"
+      ],
+      "latency_ms": 43299100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "weibo.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "111.13.225.83"
+      ],
+      "latency_ms": 1562300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "111.13.134.131",
+        "111.13.225.75",
+        "111.13.134.130",
+        "111.13.225.83"
+      ],
+      "latency_ms": 234261600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "oschina.net",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "180.76.198.147"
+      ],
+      "latency_ms": 503200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "180.76.198.147"
+      ],
+      "latency_ms": 838923200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "vip.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "14.119.64.132"
+      ],
+      "latency_ms": 1610100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "14.119.64.132",
+        "14.119.64.131",
+        "14.215.62.21"
+      ],
+      "latency_ms": 486600900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "iqiyi.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "202.108.14.125"
+      ],
+      "latency_ms": 502100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "202.108.14.124",
+        "110.242.75.40",
+        "110.242.75.41",
+        "110.242.75.43",
+        "202.108.14.130",
+        "202.108.14.125",
+        "110.242.75.42"
+      ],
+      "latency_ms": 46531200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "baishan.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "203.107.45.167"
+      ],
+      "latency_ms": 1183500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "203.107.45.167"
+      ],
+      "latency_ms": 434992100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "jd.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "211.144.27.126"
+      ],
+      "latency_ms": 675600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "106.39.171.134",
+        "211.144.27.126",
+        "211.144.24.218",
+        "111.13.149.108"
+      ],
+      "latency_ms": 41498000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "pinduoduo.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "150.158.224.195"
+      ],
+      "latency_ms": 1069800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "150.158.224.195"
+      ],
+      "latency_ms": 44093400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "meituan.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "101.236.69.56"
+      ],
+      "latency_ms": 1038300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "101.236.69.56",
+        "103.37.152.3"
+      ],
+      "latency_ms": 53592000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "alicdn.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "140.205.77.240"
+      ],
+      "latency_ms": 1021400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "115.238.23.240",
+        "140.205.77.240"
+      ],
+      "latency_ms": 371374100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "chinadns.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": null,
+      "latency_ms": 28822700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": null,
+      "latency_ms": 395555100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "people.com.cn",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "49.7.133.88"
+      ],
+      "latency_ms": 1025000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "49.7.133.88"
+      ],
+      "latency_ms": 45315200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "sohu.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "116.130.217.3"
+      ],
+      "latency_ms": 1027800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "39.156.83.199",
+        "109.244.23.96",
+        "61.135.164.50",
+        "110.43.83.35",
+        "211.100.53.32",
+        "116.130.217.3"
+      ],
+      "latency_ms": 286679200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "solidot.org",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "106.75.14.181"
+      ],
+      "latency_ms": 1028400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "106.75.14.181"
+      ],
+      "latency_ms": 418537800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "upyun.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "183.136.236.254"
+      ],
+      "latency_ms": 1027700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "183.136.236.254"
+      ],
+      "latency_ms": 1569592100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "alidns.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "203.119.169.168"
+      ],
+      "latency_ms": 1025200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "203.119.175.226"
+      ],
+      "latency_ms": 464035900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "189.cn",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "117.89.29.19"
+      ],
+      "latency_ms": 502800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "117.89.29.19"
+      ],
+      "latency_ms": 1522873200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "apache.org.mc",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": null,
+      "latency_ms": 5000284200,
+      "rcode": "TIMEOUT/ERROR",
+      "success": false,
+      "error": "read udp 127.0.0.1:55193-\u003e127.0.0.1:53: i/o timeout"
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": null,
+      "latency_ms": 86222100,
+      "rcode": "NXDOMAIN",
+      "success": true
+    },
+    "micro_better": "no"
+  },
+  {
+    "domain": "cnbeta.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": null,
+      "latency_ms": 5000606700,
+      "rcode": "TIMEOUT/ERROR",
+      "success": false,
+      "error": "read udp 127.0.0.1:55253-\u003e127.0.0.1:53: i/o timeout"
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": null,
+      "latency_ms": 180349000,
+      "rcode": "NXDOMAIN",
+      "success": true
+    },
+    "micro_better": "no"
+  },
+  {
+    "domain": "chinatelecom.com",
+    "category": "domestic",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": null,
+      "latency_ms": 5000404600,
+      "rcode": "TIMEOUT/ERROR",
+      "success": false,
+      "error": "read udp 127.0.0.1:55211-\u003e127.0.0.1:53: i/o timeout"
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": null,
+      "latency_ms": 4267185500,
+      "rcode": "SERVFAIL",
+      "success": false
+    },
+    "micro_better": "tie"
+  },
+  {
+    "domain": "medium.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "162.159.153.4"
+      ],
+      "latency_ms": 1715000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "47.88.58.234"
+      ],
+      "latency_ms": 26989100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "reddit.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.244.42.197"
+      ],
+      "latency_ms": 4320900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "174.132.167.252"
+      ],
+      "latency_ms": 24252100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "discord.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "162.159.128.233"
+      ],
+      "latency_ms": 3763400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "108.160.162.98"
+      ],
+      "latency_ms": 24794500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "wikipedia.org",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "31.13.88.169"
+      ],
+      "latency_ms": 4320900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "199.16.158.182"
+      ],
+      "latency_ms": 31368600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "thunderbird.net",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "172.66.166.3"
+      ],
+      "latency_ms": 4282800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "172.66.166.3",
+        "104.20.26.187"
+      ],
+      "latency_ms": 44866700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "fastly.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "151.101.193.57"
+      ],
+      "latency_ms": 3778500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "151.101.129.57",
+        "151.101.193.57",
+        "151.101.1.57",
+        "151.101.65.57"
+      ],
+      "latency_ms": 45897300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "npmjs.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.17.135.117"
+      ],
+      "latency_ms": 3763400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "104.17.134.117",
+        "104.17.135.117"
+      ],
+      "latency_ms": 49567500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "patreon.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "108.160.167.158"
+      ],
+      "latency_ms": 503300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "54.89.135.129"
+      ],
+      "latency_ms": 25229700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "gitlab.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "172.65.251.78"
+      ],
+      "latency_ms": 4853800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "172.65.251.78"
+      ],
+      "latency_ms": 53654300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "digitalocean.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.19.174.68"
+      ],
+      "latency_ms": 4320900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "104.19.173.68",
+        "104.19.174.68"
+      ],
+      "latency_ms": 55363100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "whatsapp.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "163.70.159.60"
+      ],
+      "latency_ms": 5377200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "163.70.159.60"
+      ],
+      "latency_ms": 58941900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "instagram.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "57.144.202.34"
+      ],
+      "latency_ms": 1048000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "104.244.46.21"
+      ],
+      "latency_ms": 25821000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "netflix.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "44.234.232.238"
+      ],
+      "latency_ms": 1076300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "3.251.50.149",
+        "54.74.73.31",
+        "54.155.178.5"
+      ],
+      "latency_ms": 61855600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "wikimedia.org",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "103.102.166.224"
+      ],
+      "latency_ms": 502900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "103.102.166.224"
+      ],
+      "latency_ms": 59357500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "tumblr.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "157.240.13.8"
+      ],
+      "latency_ms": 664400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "104.244.46.63"
+      ],
+      "latency_ms": 39277000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "office.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "13.107.6.156"
+      ],
+      "latency_ms": 509600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "13.107.6.156"
+      ],
+      "latency_ms": 50082700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "imdb.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "44.215.137.99"
+      ],
+      "latency_ms": 502900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "98.82.158.179",
+        "44.215.137.99",
+        "98.82.155.134"
+      ],
+      "latency_ms": 47488300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "microsoft.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "150.171.110.102"
+      ],
+      "latency_ms": 1936300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "150.171.110.70"
+      ],
+      "latency_ms": 45795900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "revolut.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "162.159.140.233"
+      ],
+      "latency_ms": 1588800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "172.66.0.231",
+        "162.159.140.233"
+      ],
+      "latency_ms": 78210300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "wordpress.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "192.0.78.9"
+      ],
+      "latency_ms": 3567000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "192.0.78.9",
+        "192.0.78.17"
+      ],
+      "latency_ms": 46452900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "amazonaws.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "15.197.250.250"
+      ],
+      "latency_ms": 728600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "15.197.250.250",
+        "166.117.149.112"
+      ],
+      "latency_ms": 39754400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "deezer.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.244.43.104"
+      ],
+      "latency_ms": 504000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "69.162.134.178"
+      ],
+      "latency_ms": 22034800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "facebook.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "174.132.167.252"
+      ],
+      "latency_ms": 1361800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "31.13.92.37"
+      ],
+      "latency_ms": 30282500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "netlify.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "15.197.167.90"
+      ],
+      "latency_ms": 517500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "3.33.186.135",
+        "15.197.167.90"
+      ],
+      "latency_ms": 42070000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "docker.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "23.185.0.4"
+      ],
+      "latency_ms": 745200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "23.185.0.4"
+      ],
+      "latency_ms": 47915500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "icloud.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "17.253.144.10"
+      ],
+      "latency_ms": 1073500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "17.253.144.10"
+      ],
+      "latency_ms": 53336000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "mozilla.org",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "35.190.14.201"
+      ],
+      "latency_ms": 504400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "35.190.14.201"
+      ],
+      "latency_ms": 44360800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "typepad.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.18.118.121"
+      ],
+      "latency_ms": 732000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "104.18.118.121",
+        "104.18.117.121",
+        "104.18.115.121",
+        "104.18.114.121",
+        "104.18.116.121"
+      ],
+      "latency_ms": 43061500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "cloudflare-dns.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.16.248.249"
+      ],
+      "latency_ms": 505700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "104.16.249.249",
+        "104.16.248.249"
+      ],
+      "latency_ms": 45988600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "apps.apple.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "183.250.178.90"
+      ],
+      "latency_ms": 2396100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "112.17.53.32",
+        "120.226.112.14",
+        "120.226.187.139"
+      ],
+      "latency_ms": 103013000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "prometheus.io",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "172.67.201.240"
+      ],
+      "latency_ms": 503100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "172.67.201.240",
+        "104.21.60.220"
+      ],
+      "latency_ms": 48286100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "kubernetes.io",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "3.33.186.135"
+      ],
+      "latency_ms": 503900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "3.33.186.135",
+        "15.197.167.90"
+      ],
+      "latency_ms": 48021500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "wiktionary.org",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "103.102.166.224"
+      ],
+      "latency_ms": 801000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "103.102.166.224"
+      ],
+      "latency_ms": 81804900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "google.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "142.250.77.14"
+      ],
+      "latency_ms": 950600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "142.250.196.206"
+      ],
+      "latency_ms": 47992400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "cdn77.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "88.86.109.85"
+      ],
+      "latency_ms": 803200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "88.86.109.85"
+      ],
+      "latency_ms": 47793800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "ghost.org",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "13.215.239.219"
+      ],
+      "latency_ms": 505800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "13.215.239.219",
+        "52.74.6.109"
+      ],
+      "latency_ms": 49372000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "ubuntu.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "185.125.190.29"
+      ],
+      "latency_ms": 506300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "185.125.190.20",
+        "185.125.190.21",
+        "185.125.190.29"
+      ],
+      "latency_ms": 60582100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "miro.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "3.175.207.81"
+      ],
+      "latency_ms": 504900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "3.175.207.81",
+        "3.175.207.32",
+        "3.175.207.97",
+        "3.175.207.36"
+      ],
+      "latency_ms": 49366600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "coinbase.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.18.35.15"
+      ],
+      "latency_ms": 1016400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "208.77.47.172"
+      ],
+      "latency_ms": 24993300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "github.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "20.205.243.166"
+      ],
+      "latency_ms": 623800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "20.205.243.166"
+      ],
+      "latency_ms": 46518600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "grafana.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "34.120.177.193"
+      ],
+      "latency_ms": 503700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "34.120.177.193"
+      ],
+      "latency_ms": 39315500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "akamai.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "23.33.92.29"
+      ],
+      "latency_ms": 527000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "23.52.40.96",
+        "23.52.40.113"
+      ],
+      "latency_ms": 79367200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "kickstarter.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.18.38.159"
+      ],
+      "latency_ms": 721700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "104.18.38.159",
+        "172.64.149.97"
+      ],
+      "latency_ms": 83166900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "notion.so",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "208.103.161.2"
+      ],
+      "latency_ms": 502600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "208.103.161.2",
+        "208.103.161.1"
+      ],
+      "latency_ms": 48733300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "canva.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "54.230.70.50"
+      ],
+      "latency_ms": 726200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "54.230.70.50",
+        "54.230.70.37",
+        "54.230.70.74",
+        "54.230.70.86"
+      ],
+      "latency_ms": 60999800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "cloudflare.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.16.133.229"
+      ],
+      "latency_ms": 654000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "104.16.133.229",
+        "104.16.132.229"
+      ],
+      "latency_ms": 45707000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "figma.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "13.33.151.120"
+      ],
+      "latency_ms": 758600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "65.8.76.43",
+        "65.8.76.6",
+        "65.8.76.118",
+        "65.8.76.97"
+      ],
+      "latency_ms": 47596300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "tiktok.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.244.42.197"
+      ],
+      "latency_ms": 585000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "185.45.5.35"
+      ],
+      "latency_ms": 24535200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "amazon.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "98.87.170.74"
+      ],
+      "latency_ms": 503900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "98.87.170.71",
+        "98.87.170.74",
+        "98.82.161.185"
+      ],
+      "latency_ms": 46195600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "indiegogo.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.18.5.169"
+      ],
+      "latency_ms": 503300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "104.18.5.169",
+        "104.18.4.169"
+      ],
+      "latency_ms": 79303900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "railway.app",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.18.10.246"
+      ],
+      "latency_ms": 504000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "104.18.10.246",
+        "104.18.11.246"
+      ],
+      "latency_ms": 87707300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "spotify.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "35.186.224.24"
+      ],
+      "latency_ms": 505200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "35.186.224.24"
+      ],
+      "latency_ms": 82160500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "debian.org",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "151.101.2.132"
+      ],
+      "latency_ms": 623200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "151.101.66.132",
+        "151.101.194.132",
+        "151.101.2.132",
+        "151.101.130.132"
+      ],
+      "latency_ms": 48355600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "youtube.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.244.42.197"
+      ],
+      "latency_ms": 1035000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "104.244.42.197"
+      ],
+      "latency_ms": 24717800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "opencollective.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "172.67.71.29"
+      ],
+      "latency_ms": 502400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "172.67.71.29",
+        "104.26.12.145",
+        "104.26.13.145"
+      ],
+      "latency_ms": 47746300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "atlassian.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "13.33.183.117"
+      ],
+      "latency_ms": 1575600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "13.33.183.106",
+        "13.33.183.24",
+        "13.33.183.117",
+        "13.33.183.49"
+      ],
+      "latency_ms": 46373100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "azure.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "20.70.246.20"
+      ],
+      "latency_ms": 1022100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "20.112.250.133",
+        "20.231.239.246",
+        "20.76.201.171",
+        "20.70.246.20",
+        "20.236.44.162"
+      ],
+      "latency_ms": 47591100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "square.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "162.159.140.28"
+      ],
+      "latency_ms": 504200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "172.66.0.28",
+        "162.159.140.28"
+      ],
+      "latency_ms": 112462300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "telegram.org",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "108.160.169.37"
+      ],
+      "latency_ms": 1209400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "108.160.169.181"
+      ],
+      "latency_ms": 31823100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "live.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "204.79.197.212"
+      ],
+      "latency_ms": 542700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "204.79.197.212"
+      ],
+      "latency_ms": 47105600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "vercel.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "198.169.1.193"
+      ],
+      "latency_ms": 1726000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "198.169.2.1",
+        "198.169.1.129"
+      ],
+      "latency_ms": 48168400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "adobe.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "23.33.184.229"
+      ],
+      "latency_ms": 567100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "23.205.151.14",
+        "23.205.151.70"
+      ],
+      "latency_ms": 83224600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "stackoverflow.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "198.252.206.1"
+      ],
+      "latency_ms": 705800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "198.252.206.1"
+      ],
+      "latency_ms": 43143300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "office365.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "40.112.243.53"
+      ],
+      "latency_ms": 504300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "20.119.0.28",
+        "40.112.243.53"
+      ],
+      "latency_ms": 60306900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "twitter.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "172.66.0.227"
+      ],
+      "latency_ms": 520300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "157.240.7.20"
+      ],
+      "latency_ms": 21490500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "firefox.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "35.190.14.201"
+      ],
+      "latency_ms": 503300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "35.190.14.201"
+      ],
+      "latency_ms": 39428700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "defillama.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "172.66.145.73"
+      ],
+      "latency_ms": 503500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "31.13.81.4"
+      ],
+      "latency_ms": 24205300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "linode.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "23.210.7.28"
+      ],
+      "latency_ms": 1041600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "23.210.7.28",
+        "23.210.7.39"
+      ],
+      "latency_ms": 85634600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "archlinux.org",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "209.126.35.79"
+      ],
+      "latency_ms": 506800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "209.126.35.79"
+      ],
+      "latency_ms": 325229400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "kraken.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.17.189.205"
+      ],
+      "latency_ms": 514500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "104.244.46.165"
+      ],
+      "latency_ms": 24095700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "wikidata.org",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "103.102.166.224"
+      ],
+      "latency_ms": 502400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "103.102.166.224"
+      ],
+      "latency_ms": 219721600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "asana.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "3.33.186.135"
+      ],
+      "latency_ms": 1221100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "15.197.167.90",
+        "3.33.186.135"
+      ],
+      "latency_ms": 53051400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "zoom.us",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "170.114.52.2"
+      ],
+      "latency_ms": 1589200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "170.114.52.2"
+      ],
+      "latency_ms": 50114200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "wise.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.18.39.116"
+      ],
+      "latency_ms": 660600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "104.18.39.116",
+        "172.64.148.140"
+      ],
+      "latency_ms": 55599200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "heroku.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "192.0.66.110"
+      ],
+      "latency_ms": 503300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "192.0.66.110"
+      ],
+      "latency_ms": 39415800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "slack.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "3.0.66.145"
+      ],
+      "latency_ms": 519000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "35.74.58.174",
+        "52.192.46.121",
+        "52.196.128.139",
+        "35.73.126.78"
+      ],
+      "latency_ms": 56200500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "vultr.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "108.61.13.174"
+      ],
+      "latency_ms": 502900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "108.61.13.174"
+      ],
+      "latency_ms": 46097500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "pypi.org",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "151.101.192.223"
+      ],
+      "latency_ms": 503100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "151.101.192.223",
+        "151.101.0.223",
+        "151.101.64.223",
+        "151.101.128.223"
+      ],
+      "latency_ms": 48658500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "istio.io",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "75.2.60.5"
+      ],
+      "latency_ms": 503700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "75.2.60.5"
+      ],
+      "latency_ms": 45871200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "aws.amazon.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "3.175.207.15"
+      ],
+      "latency_ms": 519300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "3.175.207.88",
+        "3.175.207.15",
+        "3.175.207.31",
+        "3.175.207.37"
+      ],
+      "latency_ms": 100991200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "teams.microsoft.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "52.123.128.14"
+      ],
+      "latency_ms": 503000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "52.123.128.14",
+        "52.123.129.14"
+      ],
+      "latency_ms": 52798800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "twitch.tv",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "151.101.66.167"
+      ],
+      "latency_ms": 713700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "128.242.240.157"
+      ],
+      "latency_ms": 27243700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "jira.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "13.227.180.4"
+      ],
+      "latency_ms": 502800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "13.227.180.4"
+      ],
+      "latency_ms": 47913600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "redhat.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "34.235.198.240"
+      ],
+      "latency_ms": 525900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "34.235.198.240",
+        "52.200.142.250"
+      ],
+      "latency_ms": 48538700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "binance.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "31.13.95.37"
+      ],
+      "latency_ms": 760300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "108.160.161.83"
+      ],
+      "latency_ms": 29382800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "kernel.org",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "172.105.4.254"
+      ],
+      "latency_ms": 568600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "172.105.4.254"
+      ],
+      "latency_ms": 45749300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "bitbucket.org",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "13.200.41.135"
+      ],
+      "latency_ms": 532100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "13.200.41.136",
+        "13.200.41.134",
+        "13.200.41.135"
+      ],
+      "latency_ms": 53520800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "pinterest.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "128.242.240.244"
+      ],
+      "latency_ms": 1215600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "108.160.161.83"
+      ],
+      "latency_ms": 20819900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "coingecko.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.18.5.118"
+      ],
+      "latency_ms": 1099800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "103.252.114.11"
+      ],
+      "latency_ms": 21957800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "confluence.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.18.34.148"
+      ],
+      "latency_ms": 769100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "104.18.34.148",
+        "172.64.153.108"
+      ],
+      "latency_ms": 119777400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "blogger.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "103.214.168.106"
+      ],
+      "latency_ms": 502800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "108.160.163.102"
+      ],
+      "latency_ms": 21739500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "apple.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "17.253.144.10"
+      ],
+      "latency_ms": 1099800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "17.253.144.10"
+      ],
+      "latency_ms": 43777700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "stripe.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "52.69.11.6"
+      ],
+      "latency_ms": 1140300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "52.69.11.6",
+        "54.92.90.44",
+        "3.115.110.210"
+      ],
+      "latency_ms": 50930400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "squarespace.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "198.49.23.180"
+      ],
+      "latency_ms": 503300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "198.49.23.181",
+        "198.185.159.180",
+        "198.49.23.180",
+        "198.185.159.181"
+      ],
+      "latency_ms": 45618400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "paypal.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "151.101.195.1"
+      ],
+      "latency_ms": 1037100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "151.101.195.1",
+        "162.159.141.96",
+        "151.101.3.1"
+      ],
+      "latency_ms": 108400600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "itunes.apple.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "183.250.178.89"
+      ],
+      "latency_ms": 700600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "183.250.178.89",
+        "183.250.178.9",
+        "183.250.178.90",
+        "183.250.178.87"
+      ],
+      "latency_ms": 424726600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "trello.com",
+    "category": "global",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "13.35.190.120"
+      ],
+      "latency_ms": 568900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "13.226.69.18",
+        "13.226.69.124",
+        "13.226.69.72",
+        "13.226.69.98"
+      ],
+      "latency_ms": 1053236500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "ajax.googleapis.com",
+    "category": "cdn_hot",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "157.240.7.20"
+      ],
+      "latency_ms": 5200000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "185.45.5.35"
+      ],
+      "latency_ms": 25152200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "cdn.polyfill.io",
+    "category": "cdn_hot",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "13.248.169.48"
+      ],
+      "latency_ms": 5200000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": null,
+      "latency_ms": 44466200,
+      "rcode": "SERVFAIL",
+      "success": false
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "cdn.jsdelivr.net",
+    "category": "cdn_hot",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "151.101.193.229"
+      ],
+      "latency_ms": 1649200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "151.101.129.229",
+        "151.101.65.229",
+        "151.101.193.229",
+        "151.101.1.229"
+      ],
+      "latency_ms": 53711700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "cdn.tailwindcss.com",
+    "category": "cdn_hot",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.26.2.143"
+      ],
+      "latency_ms": 4640000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "172.67.68.11",
+        "104.26.3.143",
+        "104.26.2.143"
+      ],
+      "latency_ms": 51466800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "unpkg.com",
+    "category": "cdn_hot",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.18.1.22"
+      ],
+      "latency_ms": 5179900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "104.18.0.22",
+        "104.18.1.22"
+      ],
+      "latency_ms": 52981700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "cdn.download.it",
+    "category": "cdn_hot",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "172.66.165.85"
+      ],
+      "latency_ms": 5704300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "104.20.29.174",
+        "172.66.165.85"
+      ],
+      "latency_ms": 52457300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "cdnjs.com",
+    "category": "cdn_hot",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.24.197.20"
+      ],
+      "latency_ms": 4135700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "104.24.197.20",
+        "104.24.196.20",
+        "172.67.66.177"
+      ],
+      "latency_ms": 57864800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "cdn.ckeditor.com",
+    "category": "cdn_hot",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "3.175.207.95"
+      ],
+      "latency_ms": 1058000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "3.175.207.128",
+        "3.175.207.81",
+        "3.175.207.95",
+        "3.175.207.65"
+      ],
+      "latency_ms": 46436500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "stackpath.bootstrapcdn.com",
+    "category": "cdn_hot",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.18.10.207"
+      ],
+      "latency_ms": 521000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "104.18.10.207",
+        "104.18.11.207"
+      ],
+      "latency_ms": 43632300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "cdn.datatables.net",
+    "category": "cdn_hot",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.26.9.123"
+      ],
+      "latency_ms": 624200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "104.26.9.123",
+        "172.67.75.33",
+        "104.26.8.123"
+      ],
+      "latency_ms": 43460200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "ssl.gstatic.com",
+    "category": "cdn_hot",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "120.253.255.98"
+      ],
+      "latency_ms": 745900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "120.253.255.98",
+        "120.253.255.98"
+      ],
+      "latency_ms": 56457500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "fonts.googleapis.com",
+    "category": "cdn_hot",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "120.253.255.97"
+      ],
+      "latency_ms": 659400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "120.253.253.97"
+      ],
+      "latency_ms": 54264300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "cdn.mysql.com",
+    "category": "cdn_hot",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.115.222.81"
+      ],
+      "latency_ms": 1034400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "104.115.222.81"
+      ],
+      "latency_ms": 48167100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "download.oracle.com",
+    "category": "cdn_hot",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "23.66.35.86"
+      ],
+      "latency_ms": 1562900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "104.83.196.85"
+      ],
+      "latency_ms": 43279100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "code.jquery.com",
+    "category": "cdn_hot",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "151.101.194.137"
+      ],
+      "latency_ms": 2406500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "151.101.130.137",
+        "151.101.194.137",
+        "151.101.66.137",
+        "151.101.2.137"
+      ],
+      "latency_ms": 44012000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "maxcdn.bootstrapcdn.com",
+    "category": "cdn_hot",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.18.10.207"
+      ],
+      "latency_ms": 502800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "104.18.11.207",
+        "104.18.10.207"
+      ],
+      "latency_ms": 113456600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "cdn.staticfile.org",
+    "category": "cdn_hot",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "45.125.35.170"
+      ],
+      "latency_ms": 2406500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "202.181.25.28",
+        "202.181.25.23",
+        "45.125.35.170",
+        "45.125.35.252",
+        "45.125.35.167",
+        "202.181.25.15"
+      ],
+      "latency_ms": 101783100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "cdnjs.cloudflare.com",
+    "category": "cdn_hot",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.17.25.14"
+      ],
+      "latency_ms": 1878400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "104.17.25.14",
+        "104.17.24.14"
+      ],
+      "latency_ms": 102311200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "rawcdn.githack.com",
+    "category": "cdn_hot",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.244.43.136"
+      ],
+      "latency_ms": 503700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "31.13.75.5"
+      ],
+      "latency_ms": 73008000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "www.gstatic.com",
+    "category": "cdn_hot",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "120.253.244.226"
+      ],
+      "latency_ms": 2379200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "120.253.253.162",
+        "120.253.253.162"
+      ],
+      "latency_ms": 41603900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "repo1.maven.org",
+    "category": "cdn_hot",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.18.18.12"
+      ],
+      "latency_ms": 697600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "104.18.18.12",
+        "104.18.19.12"
+      ],
+      "latency_ms": 131154700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "fonts.gstatic.com",
+    "category": "cdn_hot",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "120.253.253.98"
+      ],
+      "latency_ms": 2164600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "120.253.253.98",
+        "120.253.253.98"
+      ],
+      "latency_ms": 71093700,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "cdn.socket.io",
+    "category": "cdn_hot",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "13.35.190.48"
+      ],
+      "latency_ms": 2379200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "13.35.190.106",
+        "13.35.190.48",
+        "13.35.190.39",
+        "13.35.190.9"
+      ],
+      "latency_ms": 72115200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "cdn.ampproject.org",
+    "category": "cdn_hot",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "120.253.255.38"
+      ],
+      "latency_ms": 2185500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "120.253.255.102"
+      ],
+      "latency_ms": 72113000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "polyfill.io",
+    "category": "cdn_hot",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "13.248.169.48"
+      ],
+      "latency_ms": 515200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": null,
+      "latency_ms": 333704000,
+      "rcode": "SERVFAIL",
+      "success": false
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "cdn.bootcdn.net",
+    "category": "cdn_hot",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "117.187.133.33"
+      ],
+      "latency_ms": 4675600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "36.150.90.84",
+        "117.187.133.33",
+        "112.46.240.47"
+      ],
+      "latency_ms": 433226300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "download.microsoft.com",
+    "category": "cdn_hot",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "223.113.132.135"
+      ],
+      "latency_ms": 502800,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "223.113.132.135",
+        "223.113.132.39"
+      ],
+      "latency_ms": 676989300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "cdnjs.cloudflare.com_ajax_libs",
+    "category": "cdn_hot",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": null,
+      "latency_ms": 5000294300,
+      "rcode": "TIMEOUT/ERROR",
+      "success": false,
+      "error": "read udp 127.0.0.1:55462-\u003e127.0.0.1:53: i/o timeout"
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": null,
+      "latency_ms": 45038900,
+      "rcode": "NXDOMAIN",
+      "success": true
+    },
+    "micro_better": "no"
+  },
+  {
+    "domain": "cdn.webtatic.com",
+    "category": "cdn_hot",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": null,
+      "latency_ms": 5000294300,
+      "rcode": "TIMEOUT/ERROR",
+      "success": false,
+      "error": "read udp 127.0.0.1:55461-\u003e127.0.0.1:53: i/o timeout"
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": null,
+      "latency_ms": 86272900,
+      "rcode": "NXDOMAIN",
+      "success": true
+    },
+    "micro_better": "no"
+  },
+  {
+    "domain": "cdn.jsdelivr.net_npm_vue",
+    "category": "cdn_hot",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": null,
+      "latency_ms": 5000353700,
+      "rcode": "TIMEOUT/ERROR",
+      "success": false,
+      "error": "read udp 127.0.0.1:55524-\u003e127.0.0.1:53: i/o timeout"
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": null,
+      "latency_ms": 50790000,
+      "rcode": "NXDOMAIN",
+      "success": true
+    },
+    "micro_better": "no"
+  },
+  {
+    "domain": "facebook.com",
+    "category": "pollution_test",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "174.132.167.252"
+      ],
+      "latency_ms": 2408100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "69.171.235.22"
+      ],
+      "latency_ms": 21547500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "reddit.com",
+    "category": "pollution_test",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.244.42.197"
+      ],
+      "latency_ms": 2920200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "104.244.42.197"
+      ],
+      "latency_ms": 21916000,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "telegram.org",
+    "category": "pollution_test",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "108.160.169.37"
+      ],
+      "latency_ms": 5263600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "108.160.163.112"
+      ],
+      "latency_ms": 22348200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "twitter.com",
+    "category": "pollution_test",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "172.66.0.227"
+      ],
+      "latency_ms": 5263600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "104.244.42.197"
+      ],
+      "latency_ms": 25246600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "youtube.com",
+    "category": "pollution_test",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.244.42.197"
+      ],
+      "latency_ms": 5262200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "185.45.5.35"
+      ],
+      "latency_ms": 27907500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "instagram.com",
+    "category": "pollution_test",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "57.144.202.34"
+      ],
+      "latency_ms": 3935600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "108.160.165.139"
+      ],
+      "latency_ms": 34478900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "tiktok.com",
+    "category": "pollution_test",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "104.244.42.197"
+      ],
+      "latency_ms": 1097100,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "31.13.92.37"
+      ],
+      "latency_ms": 23610600,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "google.com",
+    "category": "pollution_test",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "142.250.77.14"
+      ],
+      "latency_ms": 5262200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "142.250.77.14"
+      ],
+      "latency_ms": 51807900,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "discord.com",
+    "category": "pollution_test",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "162.159.128.233"
+      ],
+      "latency_ms": 503300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "108.160.165.189"
+      ],
+      "latency_ms": 32920400,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "whatsapp.com",
+    "category": "pollution_test",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "163.70.159.60"
+      ],
+      "latency_ms": 3147200,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "163.70.159.60"
+      ],
+      "latency_ms": 50344500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "arandomstringofcharacters.zzz",
+    "category": "pollution_test",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": null,
+      "latency_ms": 5000169400,
+      "rcode": "TIMEOUT/ERROR",
+      "success": false,
+      "error": "read udp 127.0.0.1:55562-\u003e127.0.0.1:53: i/o timeout"
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": null,
+      "latency_ms": 57683300,
+      "rcode": "NXDOMAIN",
+      "success": true
+    },
+    "micro_better": "no"
+  },
+  {
+    "domain": "nonexistent.domain.for.test.xyz",
+    "category": "pollution_test",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": null,
+      "latency_ms": 5000848600,
+      "rcode": "TIMEOUT/ERROR",
+      "success": false,
+      "error": "read udp 127.0.0.1:55535-\u003e127.0.0.1:53: i/o timeout"
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": null,
+      "latency_ms": 97913200,
+      "rcode": "NXDOMAIN",
+      "success": true
+    },
+    "micro_better": "no"
+  },
+  {
+    "domain": "this-domain-does-not-exist-12345.com",
+    "category": "pollution_test",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": null,
+      "latency_ms": 5000551900,
+      "rcode": "TIMEOUT/ERROR",
+      "success": false,
+      "error": "read udp 127.0.0.1:55570-\u003e127.0.0.1:53: i/o timeout"
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": null,
+      "latency_ms": 75774500,
+      "rcode": "NXDOMAIN",
+      "success": true
+    },
+    "micro_better": "no"
+  },
+  {
+    "domain": "totally.fake.domain.abc",
+    "category": "pollution_test",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": null,
+      "latency_ms": 5000532000,
+      "rcode": "TIMEOUT/ERROR",
+      "success": false,
+      "error": "read udp 127.0.0.1:55533-\u003e127.0.0.1:53: i/o timeout"
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": null,
+      "latency_ms": 107502000,
+      "rcode": "NXDOMAIN",
+      "success": true
+    },
+    "micro_better": "no"
+  },
+  {
+    "domain": "surely-this-doesnt-exist.net",
+    "category": "pollution_test",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": null,
+      "latency_ms": 5000532000,
+      "rcode": "TIMEOUT/ERROR",
+      "success": false,
+      "error": "read udp 127.0.0.1:55534-\u003e127.0.0.1:53: i/o timeout"
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": null,
+      "latency_ms": 115804500,
+      "rcode": "NXDOMAIN",
+      "success": true
+    },
+    "micro_better": "no"
+  },
+  {
+    "domain": "1.0.0.127.in-addr.arpa",
+    "category": "special",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": null,
+      "latency_ms": 2273200,
+      "rcode": "NXDOMAIN",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": null,
+      "latency_ms": 41130000,
+      "rcode": "NXDOMAIN",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "router.local",
+    "category": "special",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": null,
+      "latency_ms": 646400,
+      "rcode": "NXDOMAIN",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": null,
+      "latency_ms": 44324300,
+      "rcode": "NXDOMAIN",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "somehost.lan",
+    "category": "special",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": null,
+      "latency_ms": 6756000,
+      "rcode": "NXDOMAIN",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": null,
+      "latency_ms": 40238200,
+      "rcode": "NXDOMAIN",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "localhost.localdomain",
+    "category": "special",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": null,
+      "latency_ms": 5274300,
+      "rcode": "NXDOMAIN",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": null,
+      "latency_ms": 44303600,
+      "rcode": "NXDOMAIN",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "printer.lan",
+    "category": "special",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": null,
+      "latency_ms": 4688300,
+      "rcode": "NXDOMAIN",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": null,
+      "latency_ms": 46468400,
+      "rcode": "NXDOMAIN",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "localhost",
+    "category": "special",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": null,
+      "latency_ms": 6756000,
+      "rcode": "NXDOMAIN",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": null,
+      "latency_ms": 49994000,
+      "rcode": "NXDOMAIN",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "tplogin.cn",
+    "category": "special",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": [
+        "120.79.8.76"
+      ],
+      "latency_ms": 4688300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": [
+        "120.79.8.76",
+        "120.79.37.191"
+      ],
+      "latency_ms": 52624300,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "192.168.1.1.in-addr.arpa",
+    "category": "special",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": null,
+      "latency_ms": 5274300,
+      "rcode": "NXDOMAIN",
+      "success": true
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": null,
+      "latency_ms": 145943500,
+      "rcode": "NOERROR",
+      "success": true
+    },
+    "micro_better": "yes"
+  },
+  {
+    "domain": "my.router",
+    "category": "special",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": null,
+      "latency_ms": 5000265500,
+      "rcode": "TIMEOUT/ERROR",
+      "success": false,
+      "error": "read udp 127.0.0.1:55586-\u003e127.0.0.1:53: i/o timeout"
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": null,
+      "latency_ms": 47534500,
+      "rcode": "NXDOMAIN",
+      "success": true
+    },
+    "micro_better": "no"
+  },
+  {
+    "domain": "router.asus.com",
+    "category": "special",
+    "microdns": {
+      "server": "127.0.0.1:53",
+      "ips": null,
+      "latency_ms": 5000265500,
+      "rcode": "TIMEOUT/ERROR",
+      "success": false,
+      "error": "read udp 127.0.0.1:55582-\u003e127.0.0.1:53: i/o timeout"
+    },
+    "system_dns": {
+      "server": "8.8.8.8:53",
+      "ips": null,
+      "latency_ms": 48159800,
+      "rcode": "NXDOMAIN",
+      "success": true
+    },
+    "micro_better": "no"
+  }
+]

@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MicroDNS 管理面板</title>
+<link rel="stylesheet" href="/static/assets/element-plus.css">
+<style>
+:root {
+  --sidebar-w: 220px; --header-h: 60px;
+  --bg: #0d1117; --bg2: #161b22; --card: #1c2333; --hover: #252d3f;
+  --border: #2d3748; --text: #e6edf3; --text2: #b0b8c4; --text3: #6b7280;
+  --blue: #58a6ff; --green: #3fb950; --red: #f85149; --orange: #d29922; --purple: #bc8cff;
+  --shadow: 0 4px 24px rgba(0,0,0,.4);
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--text);overflow:hidden}
+#app{display:flex;height:100vh;width:100vw}
+::-webkit-scrollbar{width:6px;height:6px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:var(--border);border-radius:3px}
+
+@keyframes fadeIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes slideIn{from{opacity:0;transform:translateX(-20px)}to{opacity:1;transform:translateX(0)}}
+@keyframes glow{0%,100%{box-shadow:0 0 8px rgba(88,166,255,.2)}50%{box-shadow:0 0 20px rgba(88,166,255,.4)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+
+.sidebar{width:var(--sidebar-w);background:var(--bg);display:flex;flex-direction:column;flex-shrink:0;border-right:1px solid var(--border);z-index:10;animation:slideIn .4s ease}
+.sidebar .logo{padding:20px 20px 16px;font-size:20px;font-weight:800;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:10px}
+.sidebar .logo .g1{background:linear-gradient(135deg,var(--blue),var(--purple));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.sidebar .logo .badge{font-size:10px;background:linear-gradient(135deg,var(--blue),var(--purple));color:#fff;padding:2px 8px;border-radius:10px;font-weight:600}
+.sidebar .nav{flex:1;padding:8px 0;overflow-y:auto}
+.sidebar .nav-item{display:flex;align-items:center;gap:12px;padding:11px 20px;cursor:pointer;color:var(--text2);font-size:14px;border-left:3px solid transparent;transition:all .2s;position:relative}
+.sidebar .nav-item:hover{background:var(--hover);color:var(--text);padding-left:24px}
+.sidebar .nav-item.active{background:linear-gradient(90deg,rgba(88,166,255,.1),transparent);color:var(--blue);border-left-color:var(--blue)}
+.sidebar .nav-item .icon{font-size:15px;width:20px;text-align:center;color:var(--text3);transition:color .2s}
+.sidebar .nav-item:hover .icon,.sidebar .nav-item.active .icon{color:var(--blue)}
+.sidebar .nav-item .dot-active{width:6px;height:6px;background:var(--blue);border-radius:50%;position:absolute;right:16px;top:50%;margin-top:-3px;animation:glow 2s infinite}
+.sidebar .footer{padding:16px 20px;border-top:1px solid var(--border);font-size:12px;color:var(--text3)}
+.sidebar .footer .lb{margin-top:6px;cursor:pointer;color:var(--blue);font-size:13px;transition:color .2s}
+.sidebar .footer .lb:hover{color:var(--green)}
+
+.main{flex:1;display:flex;flex-direction:column;overflow:hidden}
+.header{height:var(--header-h);display:flex;align-items:center;justify-content:space-between;padding:0 24px;background:var(--bg2);border-bottom:1px solid var(--border);flex-shrink:0}
+.header .pt{font-size:16px;font-weight:700;background:linear-gradient(135deg,var(--text),var(--text2));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.header .sb{display:flex;align-items:center;gap:24px;font-size:13px;color:var(--text2)}
+.header .sb .tag{display:flex;align-items:center;gap:6px;background:var(--card);padding:4px 12px;border-radius:20px;border:1px solid var(--border)}
+.header .dot{width:7px;height:7px;border-radius:50%;display:inline-block;animation:glow 2s infinite}
+.header .dot.on{background:var(--green)}
+.content{flex:1;padding:20px;overflow-y:auto;animation:fadeIn .4s ease}
+
+.card{background:var(--card);border-radius:14px;padding:20px;margin-bottom:16px;border:1px solid var(--border);transition:all .3s;position:relative;overflow:hidden}
+.card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--blue),var(--purple),transparent);opacity:0;transition:opacity .3s}
+.card:hover::before{opacity:1}
+.card:hover{border-color:rgba(88,166,255,.3);box-shadow:var(--shadow);transform:translateY(-1px)}
+.ct{font-size:14px;font-weight:600;color:var(--text);margin-bottom:16px;display:flex;align-items:center;justify-content:space-between}
+
+.sg{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px;margin-bottom:20px}
+.sc{background:var(--card);border-radius:14px;padding:18px;border:1px solid var(--border);text-align:center;transition:all .3s;cursor:default;position:relative;overflow:hidden;animation:fadeIn .5s ease}
+.sc::after{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(circle,rgba(88,166,255,.05),transparent 60%);opacity:0;transition:opacity .5s}
+.sc:hover::after{opacity:1}
+.sc:hover{transform:translateY(-4px);border-color:rgba(88,166,255,.3);box-shadow:var(--shadow)}
+.sc .v{font-size:28px;font-weight:800;background:linear-gradient(135deg,var(--blue),var(--purple));-webkit-background-clip:text;-webkit-text-fill-color:transparent;line-height:1.2}
+.sc .l{font-size:12px;color:var(--text2);margin-top:6px}
+.sc.green .v{background:linear-gradient(135deg,var(--green),#56d364);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.sc.red .v{background:linear-gradient(135deg,var(--red),#ff6b62);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.sc.orange .v{background:linear-gradient(135deg,var(--orange),#e3b341);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+
+.chart-box{width:100%;height:280px;animation:fadeIn .6s ease}
+.chart-box-sm{width:100%;height:220px;animation:fadeIn .6s ease}
+
+/* ===== LOGIN ===== */
+.login-wrap{flex:1;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at top left,#1a2332 0%,#0d1117 50%,#0a0e14 100%);position:relative;overflow:hidden}
+.login-wrap::before{content:'';position:absolute;width:700px;height:700px;background:radial-gradient(circle,rgba(88,166,255,.08) 0%,transparent 70%);top:-250px;left:-250px;animation:float 8s ease-in-out infinite}
+.login-wrap::after{content:'';position:absolute;width:600px;height:600px;background:radial-gradient(circle,rgba(188,140,255,.06) 0%,transparent 70%);bottom:-200px;right:-200px;animation:float 10s ease-in-out infinite reverse}
+.lc{width:400px;position:relative;z-index:1;animation:fadeIn .6s ease;background:rgba(28,35,51,.8)!important;backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.08)!important;border-radius:20px!important}
+.lc .lt{text-align:center}
+.lc .lt .lg{font-size:32px;font-weight:800;background:linear-gradient(135deg,#58a6ff,#bc8cff);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.lc .lt .st{font-size:13px;color:var(--text2);margin-top:8px}
+.lc .ft{text-align:center;margin-top:16px;font-size:12px;color:var(--text3)}
+
+/* ===== FORCE DARK TABLE ===== */
+.el-table {
+  background: transparent !important;
+  border-collapse: separate !important;
+  --el-table-border-color: transparent !important;
+  --el-table-header-bg-color: rgba(13,17,23,.95) !important;
+  --el-table-tr-bg-color: transparent !important;
+  --el-table-expanded-cell-bg-color: transparent !important;
+  --el-table-fixed-box-shadow: none !important;
+}
+.el-table__inner-wrapper, .el-table__body-wrapper, .el-table__header-wrapper {
+  background: transparent !important;
+}
+.el-table__header-wrapper { border-radius: 10px 10px 0 0 !important; overflow: hidden !important; }
+.el-table__header-wrapper tr,
+.el-table__header-wrapper th,
+.el-table__header-wrapper th.el-table__cell,
+.el-table__header-wrapper .el-table__header th,
+.el-table__header-wrapper .el-table__header th.el-table__cell,
+.el-table thead tr,
+.el-table thead th,
+.el-table thead th.el-table__cell,
+.el-table th.el-table__cell,
+.el-table th.el-table__cell .cell {
+  background-color: rgba(13,17,23,.95) !important;
+  color: #c0c8d4 !important;
+  font-weight: 700 !important;
+  font-size: 12px !important;
+  border-bottom: 2px solid rgba(45,55,72,.6) !important;
+  text-transform: uppercase !important;
+  letter-spacing: .5px !important;
+}
+.el-table th.el-table__cell, .el-table td.el-table__cell {
+  background-color: transparent !important;
+  border-bottom: 1px solid rgba(45,55,72,.3) !important;
+}
+.el-table .cell { color: #e6edf3 !important; font-size: 13px !important; }
+.el-table__body tr.el-table__row td {
+  background-color: transparent !important;
+  color: #e6edf3 !important;
+}
+.el-table__body tr.el-table__row:nth-child(odd) td {
+  background-color: rgba(22,27,34,.5) !important;
+}
+.el-table__body tr.el-table__row:nth-child(even) td {
+  background-color: rgba(13,17,23,.7) !important;
+}
+.el-table__body tr:hover td {
+  background-color: rgba(88,166,255,.12) !important;
+}
+.el-table__row { background: transparent !important; }
+.el-table--striped .el-table__body tr.el-table__row--striped td {
+  background-color: rgba(22,27,34,.4) !important;
+}
+.el-table__body tr.el-table__row--striped td {
+  background-color: rgba(22,27,34,.4) !important;
+}
+.el-table__body { border-radius: 0 0 10px 10px !important; overflow: hidden !important; }
+.el-table td, .el-table th { padding: 7px 8px !important; }
+
+/* ===== UPSTREAM TABLE ===== */
+.up-table { min-width: 840px !important; }
+.up-table .el-table__body tr.el-table__row td:first-child {
+  font-weight: 700 !important;
+  color: var(--blue) !important;
+}
+.up-table .el-table__body tr.el-table__row td:last-child .el-button {
+  margin: 0 2px;
+}
+
+/* ===== BUTTONS ===== */
+.el-button {
+  border: none !important;
+  border-radius: 8px !important;
+  transition: all .2s !important;
+  color: #e6edf3 !important;
+}
+.el-button:hover{transform:translateY(-1px)}
+.el-button--primary{background:linear-gradient(135deg,var(--blue),#1f6feb)!important;color:#fff!important}
+.el-button--primary:hover{box-shadow:0 4px 16px rgba(88,166,255,.3)!important}
+.el-button--danger{background:linear-gradient(135deg,var(--red),#d0352e)!important;color:#fff!important}
+.el-button--danger:hover{box-shadow:0 4px 16px rgba(248,81,73,.3)!important}
+.el-button--default, .el-button--small, .el-button--large {
+  background: var(--hover) !important;
+  color: #e6edf3 !important;
+  border: 1px solid var(--border) !important;
+}
+.el-button--default:hover, .el-button--small:hover {
+  background: var(--card) !important;
+  border-color: var(--blue) !important;
+  color: var(--blue) !important;
+}
+
+/* ===== INPUTS ===== */
+.el-input__wrapper, .el-input-number__increase, .el-input-number__decrease {
+  background: rgba(13,17,23,.8) !important;
+  border-color: var(--border) !important;
+  box-shadow: none !important;
+  border-radius: 8px !important;
+}
+.el-input__wrapper:hover, .el-input__wrapper.is-focus {
+  border-color: var(--blue) !important;
+  box-shadow: 0 0 0 2px rgba(88,166,255,.1) !important;
+}
+.el-input__inner { color: #e6edf3 !important; }
+.el-select .el-input__wrapper { background: rgba(13,17,23,.8) !important; }
+.el-select-dropdown { background: var(--card) !important; border: 1px solid var(--border) !important; }
+.el-select-dropdown__item { color: #e6edf3 !important; }
+.el-select-dropdown__item.hover, .el-select-dropdown__item:hover { background: var(--hover) !important; }
+
+/* ===== OTHER ===== */
+.el-dialog{--el-dialog-bg-color:var(--card)!important;--el-dialog-header-color:var(--text)!important;border:1px solid var(--border);border-radius:16px!important}
+.el-form-item__label{color:var(--text2)!important}
+.el-tag{border:none!important;border-radius:6px!important;color:#fff!important}
+.el-tag--success{background:linear-gradient(135deg,#1a7f37,#2ea043)!important}
+.el-tag--danger{background:linear-gradient(135deg,#da3633,#f85149)!important}
+.el-tag--warning{background:linear-gradient(135deg,#9a6700,#d29922)!important}
+.el-tag--primary, .el-tag--info{background:linear-gradient(135deg,#1f6feb,#58a6ff)!important}
+.el-rate__icon{color:var(--orange)!important;font-size:14px!important}
+.el-rate__text{color:var(--text2)!important}
+.el-switch__core{background:var(--hover)!important;border-color:var(--border)!important}
+.el-switch.is-checked .el-switch__core{background:var(--blue)!important}
+.el-card{border-radius:16px!important;background:var(--card)!important}
+.el-popper { background: var(--card) !important; border: 1px solid var(--border) !important; }
+.el-message-box { background: var(--card) !important; border: 1px solid var(--border) !important; }
+.el-message-box__title { color: var(--text) !important; }
+.el-message-box__message { color: var(--text2) !important; }
+</style>
+</head>
+<body>
+<div id="app">
+  <template v-if="!auth">
+    <div class="login-wrap">
+      <el-card class="lc" shadow="never">
+        <template #header><div class="lt"><div class="lg">MicroDNS</div><div class="st">本地智能DNS管理系统</div></div></template>
+        <el-form>
+          <el-form-item><el-input v-model="form.username" placeholder="用户名" size="large" /></el-form-item>
+          <el-form-item><el-input v-model="form.password" type="password" show-password placeholder="密码" size="large" @keyup.enter="onLogin" /></el-form-item>
+          <el-form-item><el-button type="primary" @click="onLogin" :loading="logging" style="width:100%" size="large">登 录</el-button></el-form-item>
+        </el-form>
+        <div class="ft">默认账号: admin / 密码: microdns</div>
+      </el-card>
+    </div>
+  </template>
+  <template v-else>
+    <div class="sidebar">
+      <div class="logo"><span class="g1">MicroDNS</span><span class="badge">v{{ version }}</span></div>
+      <div class="nav">
+        <div v-for="item in navItems" :key="item.id" class="nav-item" :class="{active:pg==item.id}" @click="switchPage(item.id)">
+          <span class="icon" v-html="item.icon"></span>{{ item.label }}
+          <span v-if="pg==item.id" class="dot-active"></span>
+        </div>
+      </div>
+      <div class="footer"><div>运行: {{ up }}</div><div class="lb" @click="onLogout">退出登录</div></div>
+    </div>
+    <div class="main">
+      <div class="header">
+        <div class="pt">{{ pgTitle }}</div>
+        <div class="sb">
+          <span class="tag"><span class="dot on"></span>运行中</span>
+          <span class="tag">QPS: {{ live.qps||0 }}</span>
+          <span class="tag">延迟: {{ live.avg_latency||0 }}ms</span>
+          <span class="tag">缓存: {{ st.cache_size||0 }}</span>
+        </div>
+      </div>
+      <div class="content">
+        <template v-if="pg=='db'">
+          <div class="sg">
+            <div class="sc"><div class="v">{{ st.total_queries||0 }}</div><div class="l">总查询数</div></div>
+            <div class="sc green"><div class="v">{{ Math.round(st.qps||0) }}</div><div class="l">QPS</div></div>
+            <div class="sc green"><div class="v">{{ (st.hit_rate||0).toFixed(1) }}%</div><div class="l">缓存命中率</div></div>
+            <div class="sc"><div class="v">{{ (st.avg_latency||0).toFixed(0) }}ms</div><div class="l">平均延迟</div></div>
+            <div class="sc"><div class="v">{{ st.cache_size||0 }}</div><div class="l">缓存条目</div></div>
+            <div class="sc" :class="(st.upstream_alive||0)<(st.upstream_total||0)?'red':'green'"><div class="v">{{ st.upstream_alive||0 }}/{{ st.upstream_total||0 }}</div><div class="l">上游活跃</div></div>
+            <div class="sc orange"><div class="v">{{ st.hot_domains||0 }}</div><div class="l">热门域名</div></div>
+            <div class="sc red"><div class="v">{{ st.polluted_total||0 }}</div><div class="l">污染拦截</div></div>
+          </div>
+          <el-row :gutter="16">
+            <el-col :xs="24" :sm="24" :md="8"><div class="card"><div class="ct">QPS 趋势</div><div id="chart-qps" class="chart-box-sm"></div></div></el-col>
+            <el-col :xs="24" :sm="24" :md="8"><div class="card"><div class="ct">缓存命中率</div><div id="chart-cache" class="chart-box-sm"></div></div></el-col>
+            <el-col :xs="24" :sm="24" :md="8"><div class="card"><div class="ct">上游延迟对比</div><div id="chart-latency" class="chart-box-sm"></div></div></el-col>
+          </el-row>
+          <el-row :gutter="16">
+            <el-col :xs="24" :sm="24" :md="12"><div class="card"><div class="ct">DNS评分排行</div>
+              <el-table :data="hdns" size="small" max-height="280" style="width:100%" stripe>
+                <el-table-column prop="name" label="名称" min-width="80"></el-table-column>
+                <el-table-column label="评分" width="160"><template #default="{r}"><el-rate :model-value="(r.score||0)/5*5" disabled show-score text-color="#d29922" score-template="{value}分"></el-rate></template></el-table-column>
+                <el-table-column label="延迟" width="75"><template #default="{r}">{{ r.latency_ms?r.latency_ms.toFixed(0)+'ms':'-' }}</template></el-table-column>
+                <el-table-column label="清洁率" width="75"><template #default="{r}">{{ r.clean_rate?r.clean_rate.toFixed(1)+'%':'-' }}</template></el-table-column>
+              </el-table>
+            </div></el-col>
+            <el-col :xs="24" :sm="24" :md="12"><div class="card"><div class="ct">热点域名 TOP10</div><div id="chart-hot" class="chart-box-sm"></div></div></el-col>
+          </el-row>
+        </template>
+        <template v-if="pg=='up'">
+          <div class="card"><div class="ct"><span>上游DNS服务器</span><el-button type="primary" size="small" @click="shAdd=true">+ 添加</el-button></div>
+            <el-table :data="ups" size="small" style="width:100%" stripe class="up-table">
+              <el-table-column prop="name" label="名称" width="85"></el-table-column>
+              <el-table-column prop="address" label="地址" width="140"></el-table-column>
+              <el-table-column prop="port" label="端口" width="55"></el-table-column>
+              <el-table-column prop="protocol" label="协议" width="60"><template #default="{r}"><el-tag :type="r.protocol=='doh'?'primary':r.protocol=='dot'?'warning':'success'" size="small" effect="dark">{{ r.protocol.toUpperCase() }}</el-tag></template></el-table-column>
+              <el-table-column label="区域" width="60"><template #default="{r}"><el-tag :type="r.region=='cn'?'success':'warning'" size="small" effect="dark">{{ r.region=='cn'?'国内':'全球' }}</el-tag></template></el-table-column>
+              <el-table-column label="延迟" width="65"><template #default="{r}">{{ r.latency_ms?r.latency_ms.toFixed(0)+'ms':'-' }}</template></el-table-column>
+              <el-table-column prop="score" label="评分" width="55"><template #default="{r}">{{ r.score?r.score.toFixed(1):'-' }}</template></el-table-column>
+              <el-table-column label="状态" width="60"><template #default="{r}"><el-tag :type="r.enabled?'success':'danger'" size="small" effect="dark">{{ r.enabled?'启用':'禁用' }}</el-tag></template></el-table-column>
+              <el-table-column label="操作" width="130" fixed="right"><template #default="{r}"><el-button size="small" @click="onTest(r)">测试</el-button><el-button size="small" type="danger" @click="onDel(r)">删除</el-button></template></el-table-column>
+            </el-table>
+          </div>
+          <el-dialog v-model="shAdd" title="添加上游" width="500px">
+            <el-form :model="uf" label-width="80px">
+              <el-form-item label="名称"><el-input v-model="uf.name" /></el-form-item>
+              <el-form-item label="地址"><el-input v-model="uf.address" /></el-form-item>
+              <el-form-item label="端口"><el-input-number v-model="uf.port" :min="1" :max="65535" /></el-form-item>
+              <el-form-item label="协议"><el-select v-model="uf.protocol"><el-option label="UDP" value="udp"/><el-option label="TCP" value="tcp"/><el-option label="DoH" value="doh"/><el-option label="DoT" value="dot"/></el-select></el-form-item>
+              <el-form-item label="区域"><el-select v-model="uf.region"><el-option label="国内" value="cn"/><el-option label="全球" value="global"/></el-select></el-form-item>
+              <el-form-item label="权重"><el-input-number v-model="uf.weight" :min="1" :max="100" /></el-form-item>
+              <el-form-item label="超时(ms)"><el-input-number v-model="uf.timeout" :min="500" :max="30000" :step="500" /></el-form-item>
+              <el-form-item><el-switch v-model="uf.enabled" active-text="启用" /></el-form-item>
+            </el-form>
+            <template #footer><el-button @click="shAdd=false">取消</el-button><el-button type="primary" @click="onAdd">保存</el-button></template>
+          </el-dialog>
+        </template>
+        <template v-if="pg=='ca'">
+          <div class="sg" style="grid-template-columns:repeat(4,1fr)">
+            <div class="sc"><div class="v">{{ ci.size||0 }}</div><div class="l">缓存条目</div></div>
+            <div class="sc green"><div class="v">{{ci.max||0}}</div><div class="l">上限</div></div>
+            <div class="sc orange"><div class="v">{{(ci.hit_rate||0).toFixed(1)}}%</div><div class="l">命中率</div></div>
+            <div class="sc"><div class="v">{{(ci.hits||0)+(ci.misses||0)}}</div><div class="l">总查询</div></div>
+          </div>
+          <div class="card"><div class="ct"><span>缓存条目</span><div><el-button size="small" @click="onPw">预热</el-button><el-button size="small" type="danger" @click="onCl">清空</el-button></div></div>
+            <el-table :data="ci.entries||[]" size="small" max-height="400" style="width:100%" stripe>
+              <el-table-column prop="domain" label="域名" min-width="200"></el-table-column>
+              <el-table-column prop="qtype" label="类型" width="60"></el-table-column>
+              <el-table-column label="结果" min-width="200"><template #default="{r}">{{ (r.ips||r.address||'').toString() }}</template></el-table-column>
+              <el-table-column prop="ttl" label="TTL" width="60"></el-table-column>
+              <el-table-column prop="source" label="来源" width="100"></el-table-column>
+            </el-table>
+          </div>
+        </template>
+        <template v-if="pg=='ho'">
+          <el-row :gutter="16">
+            <el-col :xs="24" :sm="24" :md="12"><div class="card"><div class="ct">热点域名 TOP50</div>
+              <el-table :data="hdom" size="small" max-height="500" style="width:100%" stripe>
+                <el-table-column type="index" label="#" width="50"></el-table-column>
+                <el-table-column prop="domain" label="域名" min-width="180"></el-table-column>
+                <el-table-column prop="visit_count" label="访问" width="70"></el-table-column>
+                <el-table-column prop="source" label="来源" width="80"></el-table-column>
+                <el-table-column prop="best_ip" label="最佳IP" width="140"></el-table-column>
+              </el-table>
+            </div></el-col>
+            <el-col :xs="24" :sm="24" :md="12"><div class="card"><div class="ct">DNS评分排行</div>
+              <el-table :data="hdns" size="small" max-height="500" style="width:100%" stripe>
+                <el-table-column type="index" label="#" width="50"></el-table-column>
+                <el-table-column prop="name" label="名称" width="90"></el-table-column>
+                <el-table-column label="评分" width="160"><template #default="{r}"><el-rate :model-value="(r.score||0)/5*5" disabled show-score text-color="#d29922" score-template="{value}分"></el-rate></template></el-table-column>
+                <el-table-column label="延迟" width="80"><template #default="{r}">{{ r.latency_ms?r.latency_ms.toFixed(0)+'ms':'-' }}</template></el-table-column>
+                <el-table-column label="清洁率" width="80"><template #default="{r}">{{ r.clean_rate?r.clean_rate.toFixed(1)+'%':'-' }}</template></el-table-column>
+                <el-table-column prop="queries" label="查询" width="60"></el-table-column>
+              </el-table>
+            </div></el-col>
+          </el-row>
+        </template>
+        <template v-if="pg=='po'">
+          <div class="sg" style="grid-template-columns:repeat(4,1fr)">
+            <div class="sc red"><div class="v">{{ pn.total_polluted||0 }}</div><div class="l">总污染数</div></div>
+            <div class="sc green"><div class="v">{{ (pn.clean_rate||100).toFixed(1) }}%</div><div class="l">清洁率</div></div>
+            <div class="sc"><div class="v">{{ pn.total_queries||0 }}</div><div class="l">总查询</div></div>
+            <div class="sc orange"><div class="v">{{ pn.upstream_count||0 }}</div><div class="l">污染上游</div></div>
+          </div>
+          <div class="card"><div class="ct">各上游污染统计</div>
+            <el-table :data="pt" size="small" style="width:100%" stripe>
+              <el-table-column prop="name" label="上游" width="120"></el-table-column>
+              <el-table-column prop="count" label="污染次数" width="100"><template #default="{r}"><el-tag :type="r.count>100?'danger':r.count>10?'warning':'info'" size="small" effect="dark">{{ r.count }}</el-tag></template></el-table-column>
+              <el-table-column label="健康度" min-width="200"><template #default="{r}"><el-progress :percentage="Math.max(0,100-r.count*2)" :color="r.count>50?'var(--red)':r.count>10?'var(--orange)':'var(--green)'" /></template></el-table-column>
+            </el-table>
+          </div>
+        </template>
+        <template v-if="pg=='lg'">
+          <div class="card"><div class="ct"><span>实时查询日志</span><el-input v-model="lq" placeholder="搜索域名..." style="width:200px" clearable @clear="onLd" @keyup.enter="onLd" /></div>
+            <el-table :data="logs" size="small" max-height="600" style="width:100%" stripe>
+              <el-table-column prop="time" label="时间" width="170"></el-table-column>
+              <el-table-column prop="domain" label="域名" min-width="200"></el-table-column>
+              <el-table-column prop="qtype" label="类型" width="55"></el-table-column>
+              <el-table-column label="结果" width="160"><template #default="{r}">{{ (r.ips||[]).join(', ') }}</template></el-table-column>
+              <el-table-column prop="latency_ms" label="延迟" width="80"></el-table-column>
+              <el-table-column prop="source" label="来源" width="80"></el-table-column>
+              <el-table-column label="状态" width="70"><template #default="{r}"><el-tag :type="r.cached?'warning':r.polluted?'danger':r.success?'success':'info'" size="small" effect="dark">{{ r.cached?'缓存':r.polluted?'污染':r.success?'成功':'失败' }}</el-tag></template></el-table-column>
+            </el-table>
+            <div style="margin-top:10px;text-align:center;color:var(--text3);font-size:12px">自动刷新 (3秒)</div>
+          </div>
+        </template>
+        <template v-if="pg=='di'">
+          <div class="card"><div class="ct">DNS诊断工具</div>
+            <el-form :inline="true">
+              <el-form-item label="域名"><el-input v-model="dg.domain" placeholder="example.com" @keyup.enter="onDig" /></el-form-item>
+              <el-form-item label="类型"><el-select v-model="dg.type" style="width:100px"><el-option label="A" value="A"/><el-option label="AAAA" value="AAAA"/><el-option label="CNAME" value="CNAME"/><el-option label="MX" value="MX"/><el-option label="NS" value="NS"/><el-option label="TXT" value="TXT"/></el-select></el-form-item>
+              <el-form-item><el-button type="primary" @click="onDig" :loading="dl">查询</el-button></el-form-item>
+            </el-form>
+            <el-table v-if="dr.length>0" :data="dr" size="small" style="width:100%" stripe>
+              <el-table-column prop="upstream" label="上游" width="120"></el-table-column>
+              <el-table-column prop="latency" label="延迟" width="80"></el-table-column>
+              <el-table-column label="状态" width="65"><template #default="{r}"><el-tag :type="r.success?'success':'danger'" size="small" effect="dark">{{ r.success?'成功':'失败' }}</el-tag></template></el-table-column>
+              <el-table-column prop="rcode" label="RCODE" width="70"></el-table-column>
+              <el-table-column label="回答" min-width="300"><template #default="{r}"><div v-if="r.answers">{{ r.answers.join('; ') }}</div><div v-else style="color:var(--text3)">{{ r.error||'无' }}</div></template></el-table-column>
+            </el-table>
+          </div>
+        </template>
+        <template v-if="pg=='co'">
+          <div class="card"><div class="ct">系统配置</div>
+            <el-form label-width="120px">
+              <el-form-item label="Web端口"><el-input-number v-model="cf.web.port" :min="1" :max="65535" /></el-form-item>
+              <el-form-item label="用户名"><el-input v-model="cf.web.username" /></el-form-item>
+              <el-form-item label="密码"><el-input v-model="cf.web.password" type="password" show-password /></el-form-item>
+              <el-form-item label="DNS端口"><el-input-number v-model="cf.dns.port" :min="1" :max="65535" /></el-form-item>
+              <el-form-item label="缓存大小"><el-input-number v-model="cf.cache.memory_size" :min="100" :max="1000000" /></el-form-item>
+              <el-form-item><el-button type="primary" @click="onSave">保存</el-button><el-button @click="onRl">热重载</el-button></el-form-item>
+            </el-form>
+          </div>
+        </template>
+      </div>
+    </div>
+  </template>
+</div>
+
+<script src="/static/assets/vue.global.prod.js"></script>
+<script src="/static/assets/element-plus.umd.js"></script>
+<script src="/static/assets/echarts.min.js"></script>
+<script>
+const app = Vue.createApp({
+  data() {
+    return {
+      auth: !!localStorage.getItem('t'), tk: localStorage.getItem('t') || '',
+      pg: 'db', version: '0.1.0', logging: false,
+      form: {username:'',password:''},
+      navItems: [
+        {id:'db',label:'仪表盘',icon:'&#9632;'},{id:'up',label:'上游DNS',icon:'&#8644;'},
+        {id:'ca',label:'缓存管理',icon:'&#9724;'},{id:'ho',label:'热点分析',icon:'&#9733;'},
+        {id:'po',label:'污染分析',icon:'&#9888;'},{id:'lg',label:'查询日志',icon:'&#9776;'},
+        {id:'di',label:'DNS诊断',icon:'&#9741;'},{id:'co',label:'系统配置',icon:'&#9881;'}
+      ],
+      st: {}, live: {qps:0,avg_latency:0,qps_history:[]},
+      hdns: [], hdom: [], ups: [], ci: {entries:[]}, pn: {},
+      logs: [], lq: '', dg: {domain:'',type:'A'}, dr: [], dl: false,
+      cf: {web:{port:5380,username:'',password:''},dns:{port:53},cache:{memory_size:10000}},
+      shAdd: false, uf: {name:'',address:'',port:53,protocol:'udp',region:'cn',weight:10,enabled:true,timeout:3000},
+      up: '00:00:00', _start: Date.now(), _ws: null, _timers: [], _charts: {}, _qpsData: []
+    }
+  },
+  computed: {
+    pgTitle(){return{db:'仪表盘',up:'上游DNS管理',ca:'缓存管理',ho:'热点分析',po:'污染分析',lg:'查询日志',di:'DNS诊断',co:'系统配置'}[this.pg]||'MicroDNS'},
+    pt(){const r=[];if(this.pn.polluted_upstreams)for(const[n,c]of Object.entries(this.pn.polluted_upstreams))r.push({name:n,count:c});return r}
+  },
+  methods: {
+    api(path,opt={}){
+      opt.headers=opt.headers||{};
+      opt.headers['Authorization']='Bearer '+this.tk;
+      if(!opt.method)opt.method='GET';
+      if(opt.body&&typeof opt.body==='object'){
+        opt.headers['Content-Type']='application/json';
+        opt.body=JSON.stringify(opt.body)
+      }
+      return fetch('/api'+path,opt).then(r=>{
+        if(!r.ok)return r.json().then(e=>Promise.reject(e));
+        return r.json()
+      })
+    },
+    switchPage(id){this.pg=id;this.$nextTick(()=>this.renderCharts())},
+    onLogin(){
+      this.logging=true;
+      fetch('/api/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(this.form)})
+        .then(r=>r.json()).then(d=>{if(d.token){this.tk=d.token;this.auth=true;localStorage.setItem('t',d.token);this.$message.success('登录成功');this.init()}else this.$message.error('用户名或密码错误')})
+        .catch(()=>this.$message.error('网络错误')).finally(()=>this.logging=false)
+    },
+    onLogout(){localStorage.removeItem('t');this.auth=false;this.tk='';this.destroyCharts();this.$message.info('已退出')},
+    ld(){this.api('/stats').then(d=>{Object.assign(this.st,d);if(d.qps!==undefined){this._qpsData.push(d.qps);if(this._qpsData.length>20)this._qpsData.shift()}this.renderCharts()}).catch(()=>{})},
+    ld2(){this.api('/hot-dns').then(d=>{this.hdns=d;this.renderCharts()}).catch(()=>{});this.api('/hot-domains').then(d=>{this.hdom=d;this.renderCharts()}).catch(()=>{})},
+    ld3(){this.api('/upstreams').then(d=>{this.ups=d}).catch(()=>{})},
+    ld4(){this.api('/cache').then(d=>Object.assign(this.ci,d)).catch(()=>{})},
+    ld5(){this.api('/pollution').then(d=>Object.assign(this.pn,d)).catch(()=>{})},
+    onLd(){this.api(this.lq?'/query-log/search?q='+encodeURIComponent(this.lq):'/query-log').then(d=>{this.logs=d}).catch(()=>{})},
+    ld6(){this.api('/config').then(d=>{if(d)Object.assign(this.cf,d)}).catch(()=>{})},
+    onTest(r){
+      const name = r&&r.name?r.name:'';
+      this.$message.info('正在测试 '+name+'...');
+      this.api('/upstreams/'+name+'/test',{method:'POST'})
+        .then(d=>{
+          if(d&&d.alive)this.$message.success(name+' 测试通过 ('+d.latency+'ms)');
+          else this.$message.error(name+' 测试失败: '+(d.error||'无响应'));
+          this.ld3()
+        })
+        .catch(e=>{
+          this.$message.error(name+' 测试失败: '+(e.error||'找不到上游'));
+          this.ld3()
+        })
+    },
+    onDel(r){this.$confirm('确定删除 '+r.name+'?','确认删除',{confirmButtonText:'确定',cancelButtonText:'取消',type:'warning'}).then(()=>{this.api('/upstreams/'+r.name,{method:'DELETE'}).then(()=>{this.ld3();this.$message.success('已删除')}).catch(e=>this.$message.error('删除失败: '+(e.error||'')))}).catch(()=>{})},
+    onAdd(){if(!this.uf.name){this.$message.warning('请输入名称');return}this.api('/upstreams',{method:'POST',body:this.uf}).then(d=>{if(d.ok){this.shAdd=false;this.ld3();this.$message.success('添加成功')}else this.$message.error(d.error||'失败')}).catch(e=>this.$message.error(e.error||'添加失败'))},
+    onCl(){this.api('/cache/clear',{method:'POST'}).then(()=>{this.ld4();this.$message.success('已清空')})},
+    onPw(){this.api('/cache/prewarm',{method:'POST'}).then(()=>this.$message.success('预热已启动'))},
+    onDig(){
+      if(!this.dg.domain){this.$message.warning('请输入域名');return}
+      this.dl=true;this.dr=[];
+      this.api('/dig',{method:'POST',body:{domain:this.dg.domain,type:this.dg.type}})
+        .then(d=>{
+          this.dr=d.results||[];
+          if(!this.dr.length)this.$message.warning('无结果 (请先配置上游DNS)');
+          else{const ok=this.dr.filter(r=>r.success).length;this.$message.success('查询完成: '+ok+'/'+this.dr.length+' 成功')}
+        }).catch(()=>this.$message.error('请求失败')).finally(()=>this.dl=false)
+    },
+    onSave(){this.api('/config',{method:'PUT',body:{web:{port:this.cf.web.port,username:this.cf.web.username,password:this.cf.web.password}}}).then(d=>{if(d.ok)this.$message.success('已保存');else this.$message.error('失败')})},
+    onRl(){this.api('/config/reload',{method:'POST'}).then(d=>{if(d.ok){this.ld6();this.$message.success('已热重载')}})},
+
+    destroyCharts(){Object.values(this._charts).forEach(c=>c.dispose());this._charts={}},
+    renderCharts(){
+      if(this.pg!='db')return;
+      this.$nextTick(()=>{
+        const theme = {backgroundColor:'transparent',textStyle:{color:'#8b949e'}};
+        const blue='#58a6ff',purple='#bc8cff',green='#3fb950',orange='#d29922';
+        const el1=document.getElementById('chart-qps');
+        if(el1&&!this._charts._qps){this._charts._qps=echarts.init(el1,theme)}
+        if(this._charts._qps){const d=this._qpsData.length?this._qpsData:[0];this._charts._qps.setOption({tooltip:{trigger:'axis'},grid:{left:40,right:10,top:10,bottom:25},xAxis:{type:'category',data:d.map((_,i)=>i+''),axisLabel:{show:false}},yAxis:{type:'value',splitLine:{lineStyle:{color:'rgba(45,55,72,.5)'}}},series:[{type:'line',data:d,smooth:!0,lineStyle:{width:2,color:blue},areaStyle:{color:{type:'linear',x:0,y:0,x2:0,y2:1,colorStops:[{offset:0,color:'rgba(88,166,255,.3)'},{offset:1,color:'rgba(88,166,255,0)'}]}},symbol:'circle',symbolSize:6,itemStyle:{color:blue}}]})}
+        const el2=document.getElementById('chart-cache');
+        if(el2&&!this._charts._cache){this._charts._cache=echarts.init(el2,theme)}
+        if(this._charts._cache){const h=this.st.hit_rate||0;this._charts._cache.setOption({tooltip:{formatter:({data})=>data.name+': '+data.value+'%'},series:[{type:'pie',radius:['55%','75%'],center:['50%','50%'],label:{show:false},emphasis:{scale:false},data:[{value:Math.round(h),name:'命中',itemStyle:{color:green}},{value:Math.round(100-h),name:'未命中',itemStyle:{color:'rgba(255,255,255,.1)'}}]}]})}
+        const el3=document.getElementById('chart-latency');
+        if(el3&&!this._charts._lat){this._charts._lat=echarts.init(el3,theme)}
+        if(this._charts._lat){const n=this.hdns.slice(0,8).map(r=>r.name),l=this.hdns.slice(0,8).map(r=>r.latency_ms||0);this._charts._lat.setOption({tooltip:{trigger:'axis'},grid:{left:50,right:10,top:10,bottom:30},xAxis:{type:'category',data:n,axisLabel:{rotate:30,fontSize:10,color:'#8b949e'}},yAxis:{type:'value',name:'ms',nameTextStyle:{color:'#8b949e',fontSize:10},splitLine:{lineStyle:{color:'rgba(45,55,72,.5)'}}},series:[{type:'bar',data:l,itemStyle:{color:{type:'linear',x:0,y:0,x2:0,y2:1,colorStops:[{offset:0,color:purple},{offset:1,color:blue}]}},barWidth:20}]})}
+        const el4=document.getElementById('chart-hot');
+        if(el4&&!this._charts._hot){this._charts._hot=echarts.init(el4,theme)}
+        if(this._charts._hot){const t=this.hdom.slice(0,10).reverse(),nm=t.map(r=>r.domain.length>20?r.domain.slice(0,20)+'...':r.domain),vl=t.map(r=>r.visit_count||0);this._charts._hot.setOption({tooltip:{trigger:'axis'},grid:{left:90,right:20,top:10,bottom:25},xAxis:{type:'value',splitLine:{lineStyle:{color:'rgba(45,55,72,.5)'}}},yAxis:{type:'category',data:nm,axisLabel:{fontSize:10,color:'#8b949e'}},series:[{type:'bar',data:vl,itemStyle:{color:{type:'linear',x:0,y:0,x2:1,y2:0,colorStops:[{offset:0,color:orange},{offset:1,color:blue}]}},barWidth:14}]})}
+      })
+    },
+
+    init(){
+      if(!this.auth)return;
+      this.api('/check').then(d=>{if(!d.ok)this.onLogout()}).catch(()=>this.onLogout());
+      this.ld();this.ld2();this.ld3();this.ld4();this.ld5();this.onLd();this.ld6();
+      this._timers.push(setInterval(()=>{this.ld();this.ld2()},5000));
+      this._timers.push(setInterval(()=>{this.onLd()},3000));
+      this._timers.push(setInterval(()=>{const s=Math.floor((Date.now()-this._start)/1000);this.up=String(Math.floor(s/3600)).padStart(2,'0')+':'+String(Math.floor(s%3600/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')},1000));
+      if(window.WebSocket){this._ws=new WebSocket('ws://'+location.host+'/ws?token='+this.tk);this._ws.onmessage=e=>{try{const m=JSON.parse(e.data);if(m.type==='stats'&&m.data){Object.assign(this.live,m.data);if(m.data.total_queries!==undefined)this.st.total_queries=m.data.total_queries;if(m.data.cache_size!==undefined)this.st.cache_size=m.data.cache_size;this.renderCharts()}}catch(ex){}};this._ws.onclose=()=>{setTimeout(()=>this.init(),3000)}}
+    }
+  },
+  mounted(){this.init()},
+  beforeUnmount(){this._timers.forEach(clearInterval);if(this._ws)this._ws.close();this.destroyCharts()}
+});
+app.use(ElementPlus);
+app.mount('#app');
+</script>
+</body>
+</html>
